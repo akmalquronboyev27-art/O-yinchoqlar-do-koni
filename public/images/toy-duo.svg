@@ -1,0 +1,22 @@
+<svg viewBox="0 0 320 220" xmlns="http://www.w3.org/2000/svg">
+  <g transform="translate(0,0)">
+    <path d="M18 78 Q-6 130 32 158 Q36 108 54 84 Z" fill="#7c93d6" />
+    <path d="M142 78 Q166 130 128 158 Q124 108 106 84 Z" fill="#7c93d6" />
+    <ellipse cx="80" cy="135" rx="62" ry="60" fill="#8aa0e0" />
+    <ellipse cx="80" cy="162" rx="28" ry="20" fill="#d6e6f5" />
+    <circle cx="60" cy="120" r="14" fill="#ffffff" />
+    <circle cx="100" cy="120" r="14" fill="#ffffff" />
+    <circle cx="60" cy="123" r="8" fill="#1c2230" />
+    <circle cx="100" cy="123" r="8" fill="#1c2230" />
+  </g>
+  <g transform="translate(120,0)">
+    <path d="M18 78 Q-6 130 32 158 Q36 108 54 84 Z" fill="#ef9bbf" />
+    <path d="M142 78 Q166 130 128 158 Q124 108 106 84 Z" fill="#ef9bbf" />
+    <ellipse cx="80" cy="135" rx="62" ry="60" fill="#f4a9c9" />
+    <ellipse cx="80" cy="162" rx="28" ry="20" fill="#fde2ec" />
+    <circle cx="60" cy="120" r="14" fill="#ffffff" />
+    <circle cx="100" cy="120" r="14" fill="#ffffff" />
+    <circle cx="60" cy="123" r="8" fill="#1c2230" />
+    <circle cx="100" cy="123" r="8" fill="#1c2230" />
+  </g>
+</svg>
